@@ -1,0 +1,156 @@
+# ============================================================
+# SportLink — .gitignore
+# Monorepo: React 19 (Frontend/) + Spring Boot 3.5 (Backend/)
+# ============================================================
+ 
+# ============================================================
+# SECRETS — never commit these
+# ============================================================
+*.env
+.env
+.env.*
+!.env.example
+application-dev.properties
+application-prod.properties
+application-local.properties
+ 
+# ============================================================
+# BACKEND — Java / Maven / Spring Boot
+# ============================================================
+ 
+# Maven build output
+Backend/target/
+Backend/.mvn/wrapper/maven-wrapper.jar
+ 
+# Compiled Java classes
+*.class
+ 
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+ 
+# Spring Boot logs
+Backend/*.log
+Backend/boot.log
+Backend/boot-err.log
+spring.log
+ 
+# Uploaded files (stored locally — use S3/R2 in production)
+Backend/uploads/
+uploads/
+ 
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+ 
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+ 
+# NetBeans
+nbproject/
+nbbuild/
+nbdist/
+nb-configuration.xml
+ 
+# VS Code Java
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/*.code-workspace
+ 
+# ============================================================
+# FRONTEND — Node / React / CRA
+# ============================================================
+ 
+# Dependencies
+Frontend/node_modules/
+ 
+# Production build
+Frontend/build/
+ 
+# CRA environment files
+Frontend/.env
+Frontend/.env.local
+Frontend/.env.development.local
+Frontend/.env.test.local
+Frontend/.env.production.local
+ 
+# npm / yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+ 
+# Optional: yarn integrity file
+.yarn-integrity
+ 
+# ============================================================
+# OPERATING SYSTEM
+# ============================================================
+ 
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V3
+.Trashes
+Icon?
+ 
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+ 
+# Linux
+*~
+ 
+# ============================================================
+# EDITORS
+# ============================================================
+ 
+# VS Code (keep extensions and workspace recommendations)
+.vscode/*
+!.vscode/extensions.json
+ 
+# JetBrains
+.idea/
+*.iml
+ 
+# Vim / Emacs
+*.swp
+*.swo
+.#*
+\#*#
+ 
+# ============================================================
+# MISC
+# ============================================================
+ 
+# Claude Code temp files
+.claude/
+ 
+# Test reports
+surefire-reports/
+test-results/
+ 
+# Coverage reports
+coverage/
+*.lcov
+
+
+
+
+frontend.log
+frontend-err.log
